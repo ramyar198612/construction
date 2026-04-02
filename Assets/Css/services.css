@@ -1,0 +1,258 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.overall{
+    width:90%;
+    margin: auto;
+}
+#logo{
+    width:100px;
+    height:60px;
+    
+}
+.nav ul{
+    display: flex;
+    list-style-type: none;
+    
+}
+.nav a{
+    margin: 20px;
+    text-decoration: none;
+    font-family: oswald;
+    color:rgb(14, 13, 13);
+}
+.head{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.head button{
+    background-color: orange;
+    padding: 10px 30px 10px 5px;
+    border: none;
+    border-radius: 30px;
+}
+button span{
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 18px;
+    margin: 10px;
+    font-family: inter;
+}
+/*Banner*/
+.banneroverall{
+    width:90%;
+    height:80vh;
+    margin: auto;
+    overflow: hidden;
+}
+.banner1 img{
+    width: 940px;
+    height:370px;
+    margin-left: 45px;
+    
+}
+.banner1{
+    position: absolute;
+    width:90%;
+    height:80vh;
+    margin: auto;
+    
+}
+.banner2{
+    width:90%;
+    height: 80vh;
+    margin: auto;
+    position: relative;
+    text-align: center;
+    color: white;
+    font-family: oswald;
+     background-color: rgba(12, 18, 36, 0.3);
+      padding-top: 150px;
+}
+.banner2 h1{
+    color: orange;
+    font-weight: 200;
+}
+.banner2 p{
+    margin-top: 20px;
+}
+
+/*section*/
+.section img{
+    width: 280px;
+    height:380px;
+}
+.sectionoverall{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    font-family: inter;
+}
+.section2 h3{
+    margin-top: 10px;
+}
+.section2 p{
+    margin-top: 20px;
+}
+.section2 button{
+    margin-top: 30px;
+ background-color: orange;
+    padding: 10px 30px 10px 5px;
+    border: none;
+    border-radius: 30px;
+}
+button span{
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 18px;
+    margin: 10px;
+    font-family: inter;
+}
+/*footer*/
+.how3{
+    position: relative;
+     text-align :center;
+    font-family: oswald; 
+    font-weight:200;
+ background-color: rgba(5, 22, 70, 0.3) ;
+ color:white;
+ width:100%;
+ height: 87vh;
+ padding: 20px;
+}
+.how3 h2{
+    font-weight:500;
+}
+
+.how3 span{
+    color: orange;
+}
+#go{
+    width:200px;
+    height:200px;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(17, 17, 34);
+    color: white;
+    width:90%;
+    margin: auto;
+    font-family:inter;
+    
+}
+.on{
+    position: relative;
+    display: inline;
+    padding:8px;
+    padding-right: 30px;
+    background-color: orange;
+    border-radius: 15px;
+    border: none;
+}
+.on :hover{
+    color: rgb(248, 196, 99);
+}
+.bi{
+    color: orange;
+}
+
+
+.premium{
+    margin-left:5px;
+    padding: 15px;
+    font-weight: 100;
+    font-size: small;
+}
+.quick h3{
+ margin-bottom: 20px;
+ font-weight: 300;
+}
+.quick p{
+    margin-bottom: 10px;
+    font-weight: 100;
+    font-size: small;
+}
+.our h3{
+     margin-bottom: 20px;
+ font-weight: 300;
+ margin-top: 50px;
+}
+.our p{
+        margin-bottom: 10px;
+    font-weight: 100;
+    font-size: small;
+}
+.act h3{
+     margin-bottom: 20px;
+ font-weight: 300;
+ margin-top:50px;
+ 
+}
+.act{
+            margin-bottom: 10px;
+    font-weight: 100;
+    font-size: small;
+}
+.build{
+    position: absolute;
+    
+}
+.build img{
+    width:1000px;
+    height:400px;
+
+}
+.contentoverall{
+    width:90%;
+    height: 80vh;
+ margin:auto;
+ padding:20px;
+ margin-bottom: 100px;
+ overflow: hidden;
+}
+
+
+@media only screen and (max-width:770px){
+ .head{
+        display:block;
+        text-align: center;
+        
+    }
+    .nav ul{
+        display: block;
+        
+    } 
+}
+
+
+
+@media only screen and (max-width:330px){
+    .head{
+        display:block;
+        padding-right: 90px;
+    
+    }
+    .nav ul{
+        display: block;   
+    } 
+    .head button{
+        width:200px;
+        height: 10vh;
+
+    }
+}
+
+
+
+
+    
+
+
+
+
